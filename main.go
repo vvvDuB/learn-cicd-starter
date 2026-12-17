@@ -7,8 +7,8 @@ import (
 	"log"
 	"net/http"
 	"os"
-	"time"
 	"strconv"
+	"time"
 
 	"github.com/go-chi/chi"
 	"github.com/go-chi/cors"
@@ -105,4 +105,5 @@ func main() {
 	}
 
 	log.Printf("Serving on port: %d", portNum)
+	log.Fatal(srv.ListenAndServe())
 }
