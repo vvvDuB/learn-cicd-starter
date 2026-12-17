@@ -21,9 +21,6 @@ jobs:
       - name: Go Tests
         run: go test ./... -cover
 
-      - name: Install staticcheck
-        run: go install honnef.co/go/tools/cmd/staticcheck@latest
-
   style:
     name: Style
     runs-on: ubuntu-latest
@@ -39,3 +36,6 @@ jobs:
 
       - name: Check formatting
         run: test -z $(go fmt ./...)
+
+      - name: Install staticcheck
+        run: go install honnef.co/go/tools/cmd/staticcheck@latest
